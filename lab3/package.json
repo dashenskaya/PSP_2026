@@ -1,0 +1,21 @@
+{
+  "name": "water-meters-lab3-basic-cart",
+  "version": "1.0.0",
+  "description": "ЛР 3: счётчики воды в структуре pages/components из методички, главная страница и страница подробнее",
+  "type": "module",
+  "scripts": {
+    "start": "echo \"Открой index.html через VS Code Live Server. Перед этим выполни npm install.\""
+  },
+  "keywords": [
+    "javascript",
+    "node",
+    "npm",
+    "bootstrap",
+    "lab3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}
