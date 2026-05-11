@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор — Счётчики воды</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+<!-- о нас -->
+<input type="checkbox" id="about-toggle" class="about-toggle">
+<label for="about-toggle" class="about-overlay"></label>
+<div class="about-panel">
+  <label for="about-toggle" class="about-close">✕</label>
+  <div class="about-panel-inner">
+    <h2>О нас</h2>
+    <div class="about-rows">
+      <div class="about-row">
+        <label class="about-row-label">ФИО</label>
+        <p>Николаева Дарья</p>
+      </div>
+      <div class="about-row">
+        <label class="about-row-label">Группа</label>
+        <p>ИУ5-44Б</p>
+      </div>
+      <div class="about-row">
+        <label class="about-row-label">Email</label>
+        <p>nikolaevad2@student.bmstu.ru</p>
+      </div>
+      <div class="about-row">
+        <label class="about-row-label">Адрес</label>
+        <p>Москва, 2-я Бауманская ул., д.5, стр.1</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- шапка -->
+<header class="topbar">
+  <div class="topbar-strip">
+    <div class="topbar-strip-inner">
+      <div class="strip-city">г. Москва</div>
+      <div class="strip-right">
+        <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+        <a href="mailto:nikolaevad2@student.bmstu.ru">nikolaevad2@student.bmstu.ru</a>
+      </div>
+    </div>
+  </div>
+  <div class="topbar-main">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Счётчики <em>воды</em></span>
+      </a>
+      <nav class="nav">
+        <div class="nav-item">
+          <a class="nav-link" href="index.html">Главная</a>
+        </div>
+        <div class="nav-item">
+          <label for="about-toggle" class="nav-link">
+            О нас
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M1 3l4 4 4-4" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </label>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link active" href="calculator.html">Калькулятор</a>
+        </div>
+      </nav>
+      <div class="header-right">
+        <a class="btn-where" href="#">Где купить</a>
+        <a class="header-phone" href="tel:+71234567890">+7 (123) 456-78-90</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- страница -->
+<main>
+  <section class="calc-page">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Главная</a>
+        <span class="sep">›</span>
+        <span>Калькулятор</span>
+      </div>
+
+      <h1 class="page-heading">Калькулятор</h1>
+
+      <div class="calc-card">
+
+        <!-- дисплей -->
+        <div class="calc-display">
+          <div class="expr" id="expr"></div>
+          <div class="result" id="result">0</div>
+        </div>
+
+        <div class="calc-section">
+          <div class="calc-grid-4">
+            <button class="btn btn-util" id="btn_op_clear"   title="Стереть последний символ">C</button>
+            <button class="btn btn-util" id="btn_op_sign"    title="Сменить знак">±</button>
+            <button class="btn btn-util" id="btn_op_percent" title="Процент">%</button>
+            <button class="btn btn-op"   id="btn_op_div">÷</button>
+
+            <button class="btn btn-num"  id="btn_digit_7">7</button>
+            <button class="btn btn-num"  id="btn_digit_8">8</button>
+            <button class="btn btn-num"  id="btn_digit_9">9</button>
+            <button class="btn btn-op"   id="btn_op_mult">×</button>
+
+            <button class="btn btn-num"  id="btn_digit_4">4</button>
+            <button class="btn btn-num"  id="btn_digit_5">5</button>
+            <button class="btn btn-num"  id="btn_digit_6">6</button>
+            <button class="btn btn-op"   id="btn_op_minus">−</button>
+
+            <button class="btn btn-num"  id="btn_digit_1">1</button>
+            <button class="btn btn-num"  id="btn_digit_2">2</button>
+            <button class="btn btn-num"  id="btn_digit_3">3</button>
+            <button class="btn btn-op"   id="btn_op_plus">+</button>
+
+            <button class="btn btn-num"  id="btn_digit_0">0</button>
+            <button class="btn btn-util" id="btn_000">000</button>
+            <button class="btn btn-num"  id="btn_digit_.">.</button>
+            <button class="btn btn-eq"   id="btn_op_equal">=</button>
+
+            <button class="btn btn-sci" id="btn_op_sqrt"       title="Квадратный корень">√x</button>
+            <button class="btn btn-sci" id="btn_op_square"     title="Возвести в квадрат">x²</button>
+            <button class="btn btn-sci" id="btn_op_factorial"  title="Факториал">x!</button>
+            <button class="btn btn-reset" id="btn_op_allclear" title="Полный сброс">AC</button>
+
+            <button class="btn btn-water" id="btn_water_economy" title="Конвертер литров в кубометры">💧</button>
+          </div>
+        </div>
+
+        <!-- подсказка к водной кнопке -->
+        <div class="calc-hint">
+          <strong>💧</strong> — Кнопка конвертер: литры переводим в кубометры, 1 кубометр = 1000 литров
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- подвал -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Счётчики <em>воды</em></div>
+      <span class="footer-copy">© 2026 Счетчики воды. Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
