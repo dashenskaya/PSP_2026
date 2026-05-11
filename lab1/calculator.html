@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор — Счётчики воды</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- о нас -->
+<input type="checkbox" id="about-toggle" class="about-toggle">
+<label for="about-toggle" class="about-overlay"></label>
+<div class="about-panel">
+  <label for="about-toggle" class="about-close">✕</label>
+  <div class="about-panel-inner">
+    <h2>О нас</h2>
+
+    <div class="about-rows">
+      <div class="about-row">
+        <label class="about-row-label">ФИО</label>
+        <p>Николаева Дарья</p>
+      </div>
+
+      <div class="about-row">
+        <label class="about-row-label">Группа</label>
+        <p>ИУ5-44Б</p>
+      </div>
+
+      <div class="about-row">
+        <label class="about-row-label">Email</label>
+        <p>nikolaevad2@student.bmstu.ru</p>
+      </div>
+
+      <div class="about-row">
+        <label class="about-row-label">Адрес</label>
+        <p>Москва, 2-я Бауманская ул., д.5, стр.1</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- шапка сайта -->
+<header class="topbar">
+  <div class="topbar-strip">
+    <div class="topbar-strip-inner">
+      <div class="strip-city">
+        г. Москва
+      </div>
+
+      <div class="strip-right">
+        <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+        <a href="mailto:nikolaevad2@student.bmstu.ru">nikolaevad2@student.bmstu.ru</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-main">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Счётчики <em>воды</em></span>
+      </a>
+
+      <nav class="nav">
+        <div class="nav-item">
+          <a class="nav-link" href="index.html">Главная</a>
+        </div>
+
+        <div class="nav-item">
+          <label for="about-toggle" class="nav-link">
+            О нас
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M1 3l4 4 4-4" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </label>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link active" href="calculator.html">Калькулятор</a>
+        </div>
+      </nav>
+
+      <div class="header-right">
+        <a class="btn-where" href="#">Где купить</a>
+        <a class="header-phone" href="tel:+71234567890">+7 (123) 456-78-90</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- страница калькулятора -->
+<main>
+  <section class="calc-page">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Главная</a>
+        <span class="sep">›</span>
+        <span>Калькулятор</span>
+      </div>
+
+      <h1 class="page-heading">Калькулятор</h1>
+      <div class="calc-card">
+        <div class="calc-display">
+          <div class="expr"></div>
+          <div class="result">0</div>
+        </div>
+
+        <div class="calc-grid">
+          <button class="btn light">C</button>
+          <button class="btn light">±</button>
+          <button class="btn light">AC</button>
+          <button class="btn op">÷</button>
+
+          <button class="btn">7</button>
+          <button class="btn">8</button>
+          <button class="btn">9</button>
+          <button class="btn op">×</button>
+
+          <button class="btn">4</button>
+          <button class="btn">5</button>
+          <button class="btn">6</button>
+          <button class="btn op">−</button>
+
+          <button class="btn">1</button>
+          <button class="btn">2</button>
+          <button class="btn">3</button>
+          <button class="btn op">+</button>
+
+          <button class="btn light">0</button>
+          <button class="btn light">.</button>
+
+
+          <button class="btn eq">=</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- подвал -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Счётчики <em>воды</em></div>
+      <span class="footer-copy">© 2026 Счетчики воды. Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
